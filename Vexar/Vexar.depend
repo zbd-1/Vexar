@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1795864016 source:c:\users\ozaym\onedrive\belgeler\github\vexar\src\main.cpp
+	<iostream>
+	<cstdint>
+	<string>
+	<vector>
+	<cctype>
+	"../include/vexar.hpp"
+
+1795863508 c:\users\ozaym\onedrive\belgeler\github\vexar\include\vexar.hpp
+	<string>
+	<cstdint>
+
+1795864016 source:c:\users\ozaym\onedrive\belgeler\github\vexar\tests\tests.cpp
+	<iostream>
+	<vector>
+	<string>
+	"../include/vexar.hpp"
+
